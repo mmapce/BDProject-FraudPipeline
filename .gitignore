@@ -1,0 +1,24 @@
+# Raw dataset is downloaded manually; do not commit the 100MB+ CSV.
+data/raw/creditcard.csv
+
+# Local environments and secrets
+.env
+.venv/
+venv/
+
+# Python/cache artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.ipynb_checkpoints
+
+# Local IDE/system files
+.DS_Store
+.idea/
+.vscode/
+.claude/
+
+# Runtime outputs
+checkpoints/
+logs/
+*.log

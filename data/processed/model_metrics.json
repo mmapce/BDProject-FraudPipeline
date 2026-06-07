@@ -1,0 +1,59 @@
+{
+  "feature_columns": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Time",
+    "Amount"
+  ],
+  "strategy": "raw Time and raw Amount for demo ML model; normalized amount/velocity used separately for risk score",
+  "models": [
+    {
+      "model": "GBTClassifier",
+      "auprc": 0.520795,
+      "fraud_precision": 0.210909,
+      "fraud_recall": 0.773333,
+      "fraud_f1": 0.331429,
+      "true_positive": 58,
+      "false_positive": 217,
+      "false_negative": 17,
+      "true_negative": 56670
+    },
+    {
+      "model": "RandomForestClassifier",
+      "auprc": 0.774894,
+      "fraud_precision": 0.912281,
+      "fraud_recall": 0.693333,
+      "fraud_f1": 0.787879,
+      "true_positive": 52,
+      "false_positive": 5,
+      "false_negative": 23,
+      "true_negative": 56882
+    }
+  ]
+}
